@@ -1,28 +1,28 @@
-# Umbraco Vercel Commerce Demo 🦄
+# Commerce 🦄
 
-[![Demo - Frontend](https://img.shields.io/badge/Demo-Frontend-2ea44f)](https://vercel-commerce-demo.umbraco.com) [![Demo - Backend](https://img.shields.io/badge/Demo-Backend-2ea44f)](https://admin.vercel-commerce-demo.umbraco.com)
+[![ - Frontend](https://img.shields.io/badge/-Frontend-2ea44f)](https://vercel-commerce-demo.umbraco.com) [![ - Backend](https://img.shields.io/badge/-Backend-2ea44f)](https://admin.vercel-commerce-demo.umbraco.com)
 
-The Umbraco Vercel Commerce Demo is an implementation of the official [Vercel Commerce demo](https://github.com/vercel/commerce) backed by Umbraco using the Content Delivery API and Umbraco Storefront API.
+The Commerce is an implementation of the official [ Commerce demo](https://github.com/vercel/commerce) backed by using the Content Delivery API and Storefront API.
 
 ![Screenshots](assets/animation.gif)
 
 ## Getting Started
 
-This demo is split into two parts, an Umbraco backend and the Vercel Commerce frontend. You can access the two parts within their relevant git branches. Given these are two distinct sub projects, it's best to checkout out each branch into a different folder independantly rather than checking out this main branch and switching between them.
+This demo is split into two parts, an backend and the Commerce frontend. You can access the two parts within their relevant git branches. Given these are two distinct sub projects, it's best to checkout out each branch into a different folder independantly rather than checking out this main branch and switching between them.
 
 ```bash
-git clone --branch backend/main https://github.com/umbraco/Umbraco.VercelCommerce.Demo.git backend
-git clone --branch frontend/main https://github.com/umbraco/Umbraco.VercelCommerce.Demo.git frontend
+git clone --branch backend/main https://github.com/umbraco/.VercelCommerce..git backend
+git clone --branch frontend/main https://github.com/umbraco/.VercelCommerce..git frontend
 
 ```
 
 For details on getting started with each part, view the README's in the respective branches
 
-* [Getting Started - Backend](https://github.com/umbraco/Umbraco.VercelCommerce.Demo/tree/backend/main/README.md)
-* [Getting Started - Frontend](https://github.com/umbraco/Umbraco.VercelCommerce.Demo/tree/frontend/main/README.md)
+* [Getting Started - Backend](https://github.com/umbraco/.VercelCommerce./tree/backend/main/README.md)
+* [Getting Started - Frontend](https://github.com/umbraco/.VercelCommerce./tree/frontend/main/README.md)
 
 ## License
 
-Source code copyright © 2023 Umbraco A/S & Vercel, Inc.
+Source code copyright © 2023 A/S & , Inc.
 
-All source code is licensed under MIT. The core Umbraco products are licensed under Umbracos commercial license.
+All source code is licensed under MIT. The core products are licensed under Umbracos commercial license.
